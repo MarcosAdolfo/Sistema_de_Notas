@@ -1,0 +1,17 @@
+# Ambientes virtuais
+venv/
+.venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Dados da aplicação
+src/notas_app/data/notas.json
+
+# IDE
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
